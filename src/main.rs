@@ -254,7 +254,7 @@ pub fn draw_wallpaper_bg(x: f32, y: f32, w: f32, h: f32, col_a: Color, col_b: Co
 /// Draws warm wood-grain planks across `[x, y, w, h]` for counters, tables, and shelves.
 pub fn draw_wood_surface(x: f32, y: f32, w: f32, h: f32, base: Color, grain: Color) {
     draw_rectangle(x, y, w, h, base);
-    let plank_h = 26.0;
+    let plank_h: f32 = 26.0;
     let mut py = y;
     let mut row = 0;
     while py < y + h {
